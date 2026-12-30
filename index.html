@@ -1,0 +1,59 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>My Digital Clock</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>My Digital Clock</h1>
+
+        <p class="subtitle">
+            Live Time and Countdown Timer
+        </p>
+
+        <!-- Digital Clock -->
+        <div class="clock-box">
+
+            <h2>Current Time</h2>
+
+            <div id="clock">00:00:00</div>
+
+            <p id="date"></p>
+
+        </div>
+
+        <!-- Countdown Timer -->
+        <div class="countdown-box">
+
+            <h2>Countdown Timer</h2>
+
+            <p>Select your target date and time</p>
+
+            <input
+                type="datetime-local"
+                id="targetDate">
+
+            <div id="countdown">
+                Select a date to start countdown
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
